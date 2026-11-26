@@ -15,6 +15,10 @@
 >
 > 📦 下载 APK：[Releases](https://github.com/ssmhdssmhd/MoXiTingShu/releases) ｜ [Actions 构建产物](https://github.com/ssmhdssmhd/MoXiTingShu/actions)
 >
+> v.0.0.1 直链：[MoXiTingShu.v.0.0.1.202611270303.apk](https://github.com/ssmhdssmhd/MoXiTingShu/releases/download/v.0.0.1/MoXiTingShu.v.0.0.1.202611270303.apk)（约 56 MB，arm64-v8a / armeabi-v7a / x86_64 通用包）
+>
+> SHA-256：`514c999e7f7e285f3a679ab35300cf6ca601c6d43398aac0fd9c6c0a1b02bea4`
+>
 > 版本更新见 [CHANGELOG.md](CHANGELOG.md)。
 
 ---
